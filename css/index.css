@@ -1,0 +1,26 @@
+.alert-primary{
+    background-color: brown;
+}
+
+#padre1, #padre2 {
+    width: 100%;
+    height: 30px;
+    border: 2px solid black;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#padre2 > .hijo{
+    font-size: 50px;
+}
+
+#padre1{
+    .hijo{
+        color: red;
+    }
+}
+
+.hijo{
+    font-size: 20px;
+}
